@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<operatingSystemsLearning>
+  <project>
+    <title>Operating Systems Learning Website</title>
+    <student>Palchin Rathore</student>
+    <enrolmentNumber>BTCB26O1046</enrolmentNumber>
+    <course>B.Tech. Computer Science and Business Systems</course>
+    <subject>Web Technology Lab (30261107)</subject>
+  </project>
+  <topics>
+    <topic id="os-fundamentals">
+      <name>Operating System Fundamentals</name>
+      <description>Role, goals, types, kernel and user space.</description>
+      <keyTerm>Kernel</keyTerm>
+    </topic>
+    <topic id="process-management">
+      <name>Process Management</name>
+      <description>Process states, process control block and CPU scheduling.</description>
+      <keyTerm>Context switch</keyTerm>
+    </topic>
+    <topic id="memory-management">
+      <name>Memory Management</name>
+      <description>Allocation, paging, virtual memory and page faults.</description>
+      <keyTerm>Page table</keyTerm>
+    </topic>
+    <topic id="file-systems">
+      <name>File Systems</name>
+      <description>Files, directories, metadata, paths and storage allocation.</description>
+      <keyTerm>Directory</keyTerm>
+    </topic>
+  </topics>
+</operatingSystemsLearning>
